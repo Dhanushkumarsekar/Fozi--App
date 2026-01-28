@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">fozi</string>
+    <string name="title_activity_main">fozi</string>
+    <string name="package_name">com.fozi.app</string>
+    <string name="custom_url_scheme">com.fozi.app</string>
+</resources>
